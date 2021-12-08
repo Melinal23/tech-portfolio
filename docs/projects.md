@@ -129,6 +129,8 @@ d - look right
 
 ![](./assets/sponza_2.PNG)
 
+![](./assets/sponza_3.PNG)
+
 **Description**
 
 Worked in a team of 3 to append postprocessing techniques into a sponza scene using OpenGL and C++ in Visual Studio.
