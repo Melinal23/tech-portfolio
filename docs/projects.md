@@ -123,6 +123,26 @@ d - look right
 
 [Download](https://drive.google.com/file/d/1Mds4g30hMjVAFWAGV635GqDiPlEo0h_b/view?usp=sharing) (.zip)
 
+## Advanced Sponza Scene
+
+![](./assets/sponza_1.PNG) 
+
+![](./assets/sponza_2.PNG)
+
+**Description**
+
+Worked in a team of 3 to append postprocessing techniques into a sponza scene using OpenGL and C++ in Visual Studio.
+
+Incorporated the following graphics concepts: tessellation, raytracing, denoiser blur, shadow-mapping, deferred rendering, bloom, and tone-mapping.
+
+Controls:
+
+WASD - move
+F - look down
+R - look up
+
+[Download](https://drive.google.com/file/d/1dcv-oIRmaYpz6-HatN-vyM-cPYtZ3PXd/view?usp=sharing) (.zip)
+
 
 
 
