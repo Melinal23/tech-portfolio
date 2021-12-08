@@ -141,9 +141,9 @@ Controls:
 
 WASD - move
 
-F - look down
-
 R - look up
+
+F - look down
 
 [Download](https://drive.google.com/file/d/1dcv-oIRmaYpz6-HatN-vyM-cPYtZ3PXd/view?usp=sharing) (.zip)
 
