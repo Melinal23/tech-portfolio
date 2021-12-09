@@ -12,7 +12,8 @@ title: About
 
 ## Current Role 👩🏽‍💻
 
-Software Engineering Intern at Salesforce working remotely in southern California.
+Summer 2021 - Software Engineering Intern at Salesforce working remotely in southern California.
+Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
 
 ## Recognitions 🎖
 
