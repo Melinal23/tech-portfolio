@@ -13,6 +13,8 @@ title: About
 ## Current Role 👩🏽‍💻
 
 Summer 2021 - Software Engineering Intern at Salesforce working remotely in southern California.
+Summer 2021 - Enrolled in Code Path's Advanced Coding Interview Prep Course.
+<img src="./assets/code-path.png">
 Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
 
 ## Recognitions 🎖
