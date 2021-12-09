@@ -15,7 +15,7 @@ title: About
 Summer 2021 - Software Engineering Intern at Salesforce working remotely in southern California.
 
 Summer 2021 - Enrolled in Code Path's Advanced Coding Interview Prep Course.
-<img src="./assets/code-path.png" width="200" height="200">
+<img src="./assets/code-path.png" width="640" height="480">
 
 Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
 
