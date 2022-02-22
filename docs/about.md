@@ -1,9 +1,9 @@
 ---
 id: about
-title: About
+title: About 👋 
 ---
 
-👋 Hi! I'm Melina (she/her/hers), a Computer Engineering undergrad and Computer Science grad student at Cal Poly with a graduation date of June 2022.
+Hi! I'm Melina (she/her/hers), a Computer Engineering undergrad and Computer Science grad student at Cal Poly with a graduation date of June 2022.
 
 1. Currently seeking full-time positions in front-end development and/or full-stack development.
 1. I am the Publicity Director for Women Involved in Software and Hardware (WISH).
@@ -18,6 +18,20 @@ Summer 2021 - Enrolled in Code Path's Advanced Coding Interview Prep Course.
 <img src="./assets/code-path.png" align="center" width="640" height="480">
 
 Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
+
+## Courses 🎓
+
+# Computer Science
+
+Data Structures, Advanced Algorithm Design and Analysis, Object-Oriented Programming, Systems Programming, Operating Systems, Computer Architecture, Undergraduate and Graduate Artificial Intelligence, Distributed Computing
+
+# Computer Engineering
+
+Microcontrollers and Embedded Applications, Introduction to Networks, Computer Design & Assembly Language Programming, Semiconductor Device Electronics & Digital Electronics and Integrated Circuits 
+
+# Extracurricular
+
+Real-Time 3D Computer Graphics Software, Advanced Computer Graphics, Introduction to Computer Graphics, Game Design, Artifical Intelligence in Games, Interactive Entertainment Engineering, User-Centered Interface Design and Development
 
 ## Recognitions 🎖
 
