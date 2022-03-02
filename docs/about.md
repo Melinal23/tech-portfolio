@@ -28,7 +28,7 @@ Data Structures, Advanced Algorithm Design and Analysis, Object-Oriented Program
 
 Microcontrollers and Embedded Applications, Introduction to Networks, Computer Design & Assembly Language Programming, Semiconductor Device Electronics & Digital Electronics and Integrated Circuits 
 
-### Extracurricular
+### Concentration - Computer Graphics & Game Design
 
 Real-Time 3D Computer Graphics Software, Advanced Computer Graphics, Introduction to Computer Graphics, Game Design, Artifical Intelligence in Games, Interactive Entertainment Engineering, User-Centered Interface Design and Development
 
