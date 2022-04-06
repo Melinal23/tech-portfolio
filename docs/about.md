@@ -18,6 +18,8 @@ Summer 2021 - Enrolled in Code Path's Advanced Coding Interview Prep Course.
 
 Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
 
+Spring 2022 - Participating in the Women in Animation Mentorship Circle "Exploring Careers in Writing Code for Movies" taught by Will Muto a Pipeline TD at Industrial Light & Magic.
+
 ## Courses 🎓
 
 ### Computer Science
