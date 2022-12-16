@@ -14,6 +14,11 @@ title: About
 
 - Self-paced Coursera courses including: Pixel Art for Video Games & Introduction to Electronics.
 
+## What I am Currently Reading 📖 
+
+- [How Computer Games Help Children Learn](https://www.researchgate.net/publication/261303032_How_Computer_Games_Help_Children_Learn) by David Shaffer
+- [Happy Not Perfect](https://www.amazon.com/Happy-Not-Perfect-Challenge-Thoughts-ebook/dp/B089S7JGFH) by Poppy Jamie
+
 ## Courses 🎓
 
 ### Computer Science
