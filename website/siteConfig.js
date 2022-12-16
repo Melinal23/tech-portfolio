@@ -14,7 +14,7 @@ const users = [];
 const siteConfig = {
     title: 'Melina Lopez', // Title for your website.
     tagline: 'Associate Software Developer at Walt Disney Imagineering with a curiosity and passion for storytelling through innovative technology.',
-    profilePhoto: 'img/3B2A9840.jpg',
+    profilePhoto: 'img/3B2A9843.jpg',
     url: 'https://Melinal23.github.io', // Your website URL
     baseUrl: '/tech-portfolio/', // Base URL for your project */
     // For github.io type URLs, you would set the url and baseUrl like:
