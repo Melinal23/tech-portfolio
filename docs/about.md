@@ -3,22 +3,16 @@ id: about
 title: About
 ---
 
-👋 Hi! I'm Melina (she/her/hers), a Computer Engineering undergrad and Computer Science grad student at Cal Poly with a graduation date of June 2022.
+👋 Hi! I'm Melina (she/her/ella), a recent Computer Engineering and Computer Science Cal Poly graduate!
 
-1. I am the Publicity Director for Women Involved in Software and Hardware (WISH).
-1. Programming with innovation, quality, equity, ethical tech in mind.
-1. A fun fact about me is I like to examine pieces of media (i.e. movies and music) to understanding and appreciating the technical features and roles it takes to actualize these pieces that have the ability to evoke strong emotions in audiences.
+1. Programming with curiosity, innovation, quality, ethical tech in mind.
+1. In my free time I love reading, playing video games, spending time with friends & family, and going to Disneyland!
 
 ## Current Role 👩🏽‍💻
 
-Summer 2021 - Software Engineering Intern at Salesforce working remotely in southern California.
+- Associate Software Developer at Walt Disney Imagineering.
 
-Summer 2021 - Enrolled in Code Path's Advanced Coding Interview Prep Course.
-<img src="./assets/code-path.png" align="center" width="640" height="480">
-
-Fall 2021 - Graduate Student at Cal Poly SLO working on Master's thesis.
-
-Spring 2022 - Participating in the Women in Animation Mentorship Circle "Exploring Careers in Writing Code for Movies" taught by Will Muto a Pipeline TD at Industrial Light & Magic.
+- Self-paced Coursera courses including: Pixel Art for Video Games & Introduction to Electronics.
 
 ## Courses 🎓
 
