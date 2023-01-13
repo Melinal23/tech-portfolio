@@ -17,7 +17,7 @@ title: About
 ## What I am Currently Reading 📖 
 
 - [How Computer Games Help Children Learn](https://www.researchgate.net/publication/261303032_How_Computer_Games_Help_Children_Learn) by David Shaffer
-- [Weapons of Math Destruction]([https://www.amazon.com/Happy-Not-Perfect-Challenge-Thoughts-ebook/dp/B089S7JGFH](https://www.amazon.com/Weapons-Math-Destruction-Increases-Inequality/dp/0553418815)) by Cathy O'Neil
+- [Weapons of Math Destruction](https://www.amazon.com/Happy-Not-Perfect-Challenge-Thoughts-ebook/dp/B089S7JGFH](https://www.amazon.com/Weapons-Math-Destruction-Increases-Inequality/dp/0553418815) by Cathy O'Neil
 
 ## Courses 🎓
 
