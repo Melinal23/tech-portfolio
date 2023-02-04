@@ -15,8 +15,8 @@ const siteConfig = {
     title: 'Melina Lopez', // Title for your website.
     tagline: 'Associate Software Developer at Walt Disney Imagineering with a curiosity and passion for storytelling through innovative technology.',
     profilePhoto: 'img/3B2A9843.jpg',
-    url: 'https://melinalopez.github.io', // Your website URL
-    baseUrl: '', // Base URL for your project */
+    url: 'https://Melinal23.github.io', // Your website URL
+    baseUrl: '/', // Base URL for your project */
     // For github.io type URLs, you would set the url and baseUrl like:
     //   url: 'https://facebook.github.io',
     //   baseUrl: '/test-site/',
