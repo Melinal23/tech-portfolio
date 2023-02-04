@@ -31,6 +31,5 @@ a {
 }
 
 .inner {
-    color: blue;
-    font-family: "Lucida Console", "Courier New", monospace;
+    font: "Lucida Console";
 }
