@@ -30,7 +30,7 @@ a {
     margin-right: 20px;
 }
 
-div {
+.inner {
     color: blue;
     font-family: "Lucida Console", "Courier New", monospace;
 }
