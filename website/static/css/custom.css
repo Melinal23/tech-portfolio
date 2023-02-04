@@ -29,3 +29,8 @@ a {
 .social a {
     margin-right: 20px;
 }
+
+p {
+    color: 4682B4;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
