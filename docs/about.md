@@ -10,7 +10,7 @@ title: About
 
 ## Current Role 👩🏽‍💻
 
-- Associate Software Developer at Walt Disney Imagineering.
+- Associate Software Developer at Walt Disney Imagineering
 
 - Pursuing a Google UX Design Professional Certificate
 
