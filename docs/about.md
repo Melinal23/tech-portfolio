@@ -22,7 +22,7 @@ Data Structures, Advanced Algorithm Design and Analysis, Object-Oriented Program
 
 ### Computer Engineering
 
-Microcontrollers and Embedded Applications, Introduction to Networks, Computer Design & Assembly Language Programming, Semiconductor Device Electronics & Digital Electronics and Integrated Circuits 
+Electric Circuit Analysis, Microcontrollers & Embedded Applications, Introduction to Networks, Computer Design & Assembly Language Programming, Semiconductor Device Electronics, Continuous-Time Signals & Systems, and Digital Electronics & Integrated Circuits 
 
 ### Concentration - Computer Graphics & Game Design
 
