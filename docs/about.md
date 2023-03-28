@@ -1,9 +1,9 @@
 ---
 id: about
-title: About
+title: About Me
 ---
 
-👋 Hi! I'm Melina (she/her/ella), a recent Computer Engineering and Computer Science Cal Poly graduate!
+👋 Hi! I'm Melina (she/her/ella), a 2022 Computer Engineering and Computer Science Cal Poly graduate!
 
 1. Programming with curiosity, innovation, quality, ethical tech in mind.
 1. In my free time I love reading, playing video games, spending time with friends & family, and going to Disneyland!
