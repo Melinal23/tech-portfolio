@@ -37,4 +37,5 @@ Real-Time 3D Computer Graphics Software, Advanced Computer Graphics, Introductio
 
 ## What I am Currently Reading 📖 
 
-- [How Computer Games Help Children Learn](https://www.researchgate.net/publication/261303032_How_Computer_Games_Help_Children_Learn) by David Shaffer
+- [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) by Brené Brown
+- [3D Math Primer for Graphics and Game Development](https://gamemath.com/) by Fletcher Dunn and Ian Parbery
