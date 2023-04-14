@@ -38,4 +38,4 @@ Real-Time 3D Computer Graphics Software, Advanced Computer Graphics, Introductio
 ## What I am Currently Reading 📖 
 
 - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) by Brené Brown
-- [3D Math Primer for Graphics and Game Development](https://gamemath.com/) by Fletcher Dunn and Ian Parbery
+- [Introduction to Show Networking](https://www.amazon.com/Introduction-Show-Networking-John-Huntington/dp/1735763802) by John Huntington
