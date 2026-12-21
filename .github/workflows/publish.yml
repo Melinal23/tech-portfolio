@@ -1,27 +1,33 @@
-# This workflow will do a clean install of node dependencies, build the source code and run tests across different versions of node
-# For more information see: https://help.github.com/actions/language-and-framework-guides/using-nodejs-with-github-actions
-
 name: Publish Portfolio to GitHub Pages
 
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    container:
-      image: joatmon08/tech-portfolio
     steps:
-    - uses: actions/checkout@v2
-    - name: Install dependencies and static website
-      run: |
-        cd website
-        yarn install
-        yarn build
-    - name: Push to Github Pages branch
-      run: |
-        cd website/build/tech-portfolio
-        touch .nojekyll
-        GITHUB_TOKEN=${{ secrets.GITHUB_TOKEN }} INPUT_DIRECTORY=$(pwd) publish.sh
-        
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies and build static website
+        working-directory: website
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+
+      - name: Push to GitHub Pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: website/build/tech-portfolio
+          force_orphan: true
