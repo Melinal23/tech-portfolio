@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Melina Lopez Blog</title>
+        <link>https://Melinal23.github.io/tech-portfolio/blog</link>
+        <description>The best place to stay up-to-date with the latest Melina Lopez news and events.</description>
+        <lastBuildDate>Thu, 15 Dec 2022 06:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <image>
+            <title>Melina Lopez Blog</title>
+            <url>https://Melinal23.github.io/tech-portfolio/undefined</url>
+            <link>https://Melinal23.github.io/tech-portfolio/blog</link>
+        </image>
+        <copyright>Copyright © 2026 Melina Lopez</copyright>
+        <item>
+            <title><![CDATA[My Vision Board]]></title>
+            <link>https://Melinal23.github.io/tech-portfolio/blog/2022/12/15/blog-post.html</link>
+            <guid>https://Melinal23.github.io/tech-portfolio/blog/2022/12/15/blog-post.html</guid>
+            <pubDate>Thu, 15 Dec 2022 06:00:00 GMT</pubDate>
+            <description><![CDATA[<p>Coming December 2022!</p> ]]></description>
+        </item>
+        <item>
+            <title><![CDATA[My Summer at Salesforce]]></title>
+            <link>https://Melinal23.github.io/tech-portfolio/blog/2021/10/14/blog-post.html</link>
+            <guid>https://Melinal23.github.io/tech-portfolio/blog/2021/10/14/blog-post.html</guid>
+            <pubDate>Thu, 14 Oct 2021 06:00:00 GMT</pubDate>
+            <description><![CDATA[<p>In the summer of 2019, I took a trip to San Francisco with friends in which we drove around looking in awe at the tall buildings in the financial district. I remember passing by the Salesforce tower and asking my friends which company that tower belo...</p>]]></description>
+        </item>
+        <item>
+            <title><![CDATA[vGHC 2020]]></title>
+            <link>https://Melinal23.github.io/tech-portfolio/blog/2020/10/02/blog-post.html</link>
+            <guid>https://Melinal23.github.io/tech-portfolio/blog/2020/10/02/blog-post.html</guid>
+            <pubDate>Fri, 02 Oct 2020 06:00:00 GMT</pubDate>
+            <description><![CDATA[<p>I learned how to create my technical portfolio at Grace Hopper Celebration 2020!</p> ]]></description>
+        </item>
+    </channel>
+</rss>

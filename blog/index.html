@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><title>Blog · Melina Lopez</title><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="generator" content="Docusaurus"/><meta name="description" content="Senior Software Product Engineer at Walt Disney Imagineering, building AI assistants and agent tooling, with a curiosity and passion for storytelling through innovative technology."/><meta name="docsearch:language" content="en"/><meta property="og:title" content="Blog · Melina Lopez"/><meta property="og:type" content="website"/><meta property="og:url" content="https://Melinal23.github.io/tech-portfolio/"/><meta property="og:description" content="Senior Software Product Engineer at Walt Disney Imagineering, building AI assistants and agent tooling, with a curiosity and passion for storytelling through innovative technology."/><meta name="twitter:card" content="summary"/><link rel="shortcut icon" href="/tech-portfolio/img/favicon.ico"/><link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/default.min.css"/><link rel="alternate" type="application/atom+xml" href="https://Melinal23.github.io/tech-portfolio/blog/atom.xml" title="Melina Lopez Blog ATOM Feed"/><link rel="alternate" type="application/rss+xml" href="https://Melinal23.github.io/tech-portfolio/blog/feed.xml" title="Melina Lopez Blog RSS Feed"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&amp;family=Silkscreen&amp;family=Nunito:wght@400;600;800&amp;display=swap"/><script type="text/javascript" src="https://buttons.github.io/buttons.js"></script><script type="text/javascript" src="/tech-portfolio/js/game.js"></script><script src="/tech-portfolio/js/scrollSpy.js"></script><link rel="stylesheet" href="/tech-portfolio/css/main.css"/><script src="/tech-portfolio/js/codetabs.js"></script></head><body class="blog"><div class="fixedHeaderContainer"><div class="headerWrapper wrapper"><header><a href="/tech-portfolio/"><h2 class="headerTitle">Melina Lopez</h2></a><div class="navigationWrapper navigationSlider"><nav class="slidingNav"><ul class="nav-site nav-site-internal"><li class=""><a href="/tech-portfolio/docs/about" target="_self">About</a></li><li class=""><a href="/tech-portfolio/docs/projects" target="_self">Projects</a></li><li class="siteNavGroupActive siteNavItemActive"><a href="/tech-portfolio/blog/" target="_self">Blog</a></li></ul></nav></div></header></div></div><div class="navPusher"><div class="docMainWrapper wrapper"><div class="docsNavContainer" id="docsNav"><nav class="toc"><div class="toggleNav"><section class="navWrapper wrapper"><div class="navBreadcrumb wrapper"><div class="navToggle" id="navToggler"><div class="hamburger-menu"><div class="line1"></div><div class="line2"></div><div class="line3"></div></div></div><h2><i>›</i><span>Recent Posts</span></h2><div class="tocToggler" id="tocToggler"><i class="icon-toc"></i></div></div><div class="navGroups"><div class="navGroup"><h3 class="navGroupCategoryTitle">Recent Posts</h3><ul class=""><li class="navListItem"><a class="navItem" href="/tech-portfolio/blog/2022/12/15/blog-post">My Vision Board</a></li><li class="navListItem"><a class="navItem" href="/tech-portfolio/blog/2021/10/14/blog-post">My Summer at Salesforce</a></li><li class="navListItem"><a class="navItem" href="/tech-portfolio/blog/2020/10/02/blog-post">vGHC 2020</a></li></ul></div></div></section></div><script>
+            var coll = document.getElementsByClassName('collapsible');
+            var checkActiveCategory = true;
+            for (var i = 0; i < coll.length; i++) {
+              var links = coll[i].nextElementSibling.getElementsByTagName('*');
+              if (checkActiveCategory){
+                for (var j = 0; j < links.length; j++) {
+                  if (links[j].classList.contains('navListItemActive')){
+                    coll[i].nextElementSibling.classList.toggle('hide');
+                    coll[i].childNodes[1].classList.toggle('rotate');
+                    checkActiveCategory = false;
+                    break;
+                  }
+                }
+              }
+
+              coll[i].addEventListener('click', function() {
+                var arrow = this.childNodes[1];
+                arrow.classList.toggle('rotate');
+                var content = this.nextElementSibling;
+                content.classList.toggle('hide');
+              });
+            }
+
+            document.addEventListener('DOMContentLoaded', function() {
+              createToggler('#navToggler', '#docsNav', 'docsSliderActive');
+              createToggler('#tocToggler', 'body', 'tocActive');
+
+              var headings = document.querySelector('.toc-headings');
+              headings && headings.addEventListener('click', function(event) {
+                var el = event.target;
+                while(el !== headings){
+                  if (el.tagName === 'A') {
+                    document.body.classList.remove('tocActive');
+                    break;
+                  } else{
+                    el = el.parentNode;
+                  }
+                }
+              }, false);
+
+              function createToggler(togglerSelector, targetSelector, className) {
+                var toggler = document.querySelector(togglerSelector);
+                var target = document.querySelector(targetSelector);
+
+                if (!toggler) {
+                  return;
+                }
+
+                toggler.onclick = function(event) {
+                  event.preventDefault();
+
+                  target.classList.toggle(className);
+                };
+              }
+            });
+        </script></nav></div><div class="container mainContainer postContainer blogContainer"><div class="wrapper"><div class="posts"><div class="post"><header class="postHeader"><h1 class="postHeaderTitle"><a href="/tech-portfolio/blog/2022/12/15/blog-post">My Vision Board</a></h1><p class="post-meta">December 15, 2022</p><div class="authorBlock"></div></header><article class="post-content"><div><span><p>Coming December 2022!</p>
+</span></div></article></div><div class="post"><header class="postHeader"><h1 class="postHeaderTitle"><a href="/tech-portfolio/blog/2021/10/14/blog-post">My Summer at Salesforce</a></h1><p class="post-meta">October 14, 2021</p><div class="authorBlock"></div></header><article class="post-content"><div><span><p>In the summer of 2019, I took a trip to San Francisco with friends in which we drove around looking in awe at the tall buildings in the financial district. I remember passing by the Salesforce tower and asking my friends which company that tower belonged to, they proceeded to tell me all about Salesforce. At that moment I knew I would never apply to work there, not because the company sounded awful, but because the company and the work it does sounded great and my imposter syndrome convinced me that I would not be able to make a meaningful contribution to the company.</p>
+<p>But then, in the fall of 2020, I attended the virtual Grace Hopper Conference where I made the fateful choice to visit the Salesforce booth and talk to the recruiters there. From there I learned more about their diversity and inclusion initiatives, social and environmental impact initiatives, their care for their customers, and much more. I knew I needed to apply. I began the interviewing process where I got to meet my manager and I knew that this is where I wanted to intern. The day I got the offer I knew in a heartbeat I was going to accept it.</p>
+<p>Fast forward to June 2021, I started my internship at Salesforce as a Software Engineering intern on the Lighting Raptor Runtime Team where I got to choose my intern project because my manager explained that she wanted me to own my project and be exciting to work on it. I choose to build Thinkster's Real World App (RWA), a single-page web application, utilizing Lighting Web Runtime (LWR) and LWC (Lighting Web Components). I choose this project because it was the perfect introduction to what my team works on at Salesforce. In addition, the RWA would be helpful for current and future Salesforce customers to determine if LWCs is right for them by providing them with a concrete use case of what LWCs are capable of. The idea of contributing something to the company that will help customers was just so exciting to me!</p>
+<p>Through my project, team, and internship I not only learned what LWCs were and how powerful they are, but also how to be a better developer. With my mentor's help, I learned more about peer programming, pull requests, and how to better use the tools around me to be a more productive and purposeful developer. I also learned how to give great presentations and how to consider security and customers in the development process from trailhead modules.</p>
+<p>Overall, I learned a lot from my time at Salesforce. I am more confident in my skills and I am beyond grateful to have had the experience. Lastly, I am grateful that I was able to make really great connections with other interns via Futureforce events, we still talk even after the internship has ended.</p>
+<p>To end my blog I want to give a piece of advice to anyone searching for an internship as a SWE, please apply. Something a professor once told me was, &quot;Let the first no you hear in the interviewing process be from the company, not you.&quot; You never know what can happen if you don’t try, don’t shut down an opportunity before it begins.</p>
+</span></div></article></div><div class="post"><header class="postHeader"><h1 class="postHeaderTitle"><a href="/tech-portfolio/blog/2020/10/02/blog-post">vGHC 2020</a></h1><p class="post-meta">October 2, 2020</p><div class="authorBlock"></div></header><article class="post-content"><div><span><p>I learned how to create my technical portfolio at Grace Hopper Celebration
+2020!</p>
+</span></div></article></div><div class="docs-prevnext"></div></div></div></div></div><footer class="nav-footer" id="footer"><div class="footer-inner"><div class="footer-brand"><span class="footer-name"><svg width="21" height="18" viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true"><rect x="1" y="0" width="1" height="1" fill="#4a3a5c"></rect><rect x="2" y="0" width="1" height="1" fill="#4a3a5c"></rect><rect x="4" y="0" width="1" height="1" fill="#4a3a5c"></rect><rect x="5" y="0" width="1" height="1" fill="#4a3a5c"></rect><rect x="0" y="1" width="1" height="1" fill="#4a3a5c"></rect><rect x="1" y="1" width="1" height="1" fill="#ff8fb7"></rect><rect x="2" y="1" width="1" height="1" fill="#ffffff"></rect><rect x="3" y="1" width="1" height="1" fill="#4a3a5c"></rect><rect x="4" y="1" width="1" height="1" fill="#ff8fb7"></rect><rect x="5" y="1" width="1" height="1" fill="#ff8fb7"></rect><rect x="6" y="1" width="1" height="1" fill="#4a3a5c"></rect><rect x="0" y="2" width="1" height="1" fill="#4a3a5c"></rect><rect x="1" y="2" width="1" height="1" fill="#ff8fb7"></rect><rect x="2" y="2" width="1" height="1" fill="#ff8fb7"></rect><rect x="3" y="2" width="1" height="1" fill="#ff8fb7"></rect><rect x="4" y="2" width="1" height="1" fill="#ff8fb7"></rect><rect x="5" y="2" width="1" height="1" fill="#e86a98"></rect><rect x="6" y="2" width="1" height="1" fill="#4a3a5c"></rect><rect x="1" y="3" width="1" height="1" fill="#4a3a5c"></rect><rect x="2" y="3" width="1" height="1" fill="#ff8fb7"></rect><rect x="3" y="3" width="1" height="1" fill="#ff8fb7"></rect><rect x="4" y="3" width="1" height="1" fill="#ff8fb7"></rect><rect x="5" y="3" width="1" height="1" fill="#4a3a5c"></rect><rect x="2" y="4" width="1" height="1" fill="#4a3a5c"></rect><rect x="3" y="4" width="1" height="1" fill="#e86a98"></rect><rect x="4" y="4" width="1" height="1" fill="#4a3a5c"></rect><rect x="3" y="5" width="1" height="1" fill="#4a3a5c"></rect></svg> Melina Lopez</span><span class="footer-hint">made with love and pixels</span></div><section class="social"><a class="px" href="https://www.linkedin.com/in/melinalopez21" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img alt="" src="/tech-portfolio/img/linkedin.svg"/></a><a class="px" href="https://github.com/Melinal23" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img alt="" src="/tech-portfolio/img/github.svg"/></a></section></div><section class="copyright">Copyright © 2026 Melina Lopez</section></footer></div></body></html>
