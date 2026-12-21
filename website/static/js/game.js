@@ -6,14 +6,6 @@
   }
 
   var TONES = ['pink', 'mint', 'lilac', 'butter', 'sky'];
-  var HEART = '<svg viewBox="0 0 7 6" shape-rendering="crispEdges" aria-hidden="true">' +
-    [['.kk.kk.'], ['kpwkppk'], ['kppppPk'], ['.kpppk.'], ['..kPk..'], ['...k...']].map(function (r, y) {
-      return r[0].split('').map(function (c, x) {
-        var f = { k: '#4a3a5c', p: '#ff8fb7', P: '#e86a98', w: '#fff' }[c];
-        return f ? '<rect x="' + x + '" y="' + y + '" width="1" height="1" fill="' + f + '"/>' : '';
-      }).join('');
-    }).join('') + '</svg>';
-
   ready(function () {
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -59,41 +51,6 @@
         });
       }, { threshold: 0.12 });
       targets.forEach(function (t) { io.observe(t); });
-    }
-
-    // 4) Konami code: ↑↑↓↓←→←→BA → it rains hearts.
-    var code = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];
-    var pos = 0;
-    document.addEventListener('keydown', function (e) {
-      var k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      pos = (k === code[pos]) ? pos + 1 : (k === code[0] ? 1 : 0);
-      if (pos === code.length) { pos = 0; heartRain(); }
-    });
-
-    function heartRain() {
-      toast();
-      if (reduce) return;
-      for (var h = 0; h < 36; h++) {
-        var el = document.createElement('div');
-        el.className = 'rain-heart';
-        el.innerHTML = HEART;
-        el.style.left = (Math.random() * 100) + 'vw';
-        el.style.animationDelay = (Math.random() * 1.6) + 's';
-        el.style.animationDuration = (2.4 + Math.random() * 1.8) + 's';
-        var s = 18 + Math.round(Math.random() * 3) * 7;
-        el.style.width = s + 'px';
-        document.body.appendChild(el);
-        setTimeout((function (x) { return function () { x.remove(); }; })(el), 6000);
-      }
-    }
-
-    function toast() {
-      var t = document.createElement('div');
-      t.className = 'px toast';
-      t.innerHTML = HEART + '<div><strong>Secret unlocked!</strong><small>+100 friendship points</small></div>';
-      document.body.appendChild(t);
-      setTimeout(function () { t.classList.add('show'); }, 20);
-      setTimeout(function () { t.classList.remove('show'); setTimeout(function () { t.remove(); }, 400); }, 3000);
     }
   });
 })();

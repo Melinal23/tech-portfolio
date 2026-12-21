@@ -26,7 +26,7 @@ class Footer extends React.Component {
         <div className="footer-inner">
           <div className="footer-brand">
             <span className="footer-name"><Heart /> {config.title}</span>
-            <span className="footer-hint">made with love and pixels · psst, try the konami code</span>
+            <span className="footer-hint">made with love and pixels</span>
           </div>
           <section className="social">
             <a className="px" href={"https://www.linkedin.com/in/" + config.socialMedia.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
