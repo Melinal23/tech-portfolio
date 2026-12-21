@@ -3,16 +3,22 @@ id: about
 title: About Me
 ---
 
-👋 Hi! I'm Melina (she/her/ella), a 2022 Computer Engineering and Computer Science Cal Poly graduate!
+👋 Hi! I'm Melina (she/her/ella), a full-stack software engineer at Walt Disney Imagineering and a Cal Poly graduate (B.S. Computer Engineering 2021, M.S. Computer Science 2022)!
 
 1. Programming with curiosity, innovation, quality, ethical tech in mind.
 1. In my free time I love reading, playing video games, spending time with friends & family, and going to Disneyland!
 
 ## Current Role 👩🏽‍💻
 
-- Associate Software Developer at Walt Disney Imagineering
+- Software Product Engineer Sr. at Walt Disney Imagineering
+- Building AI assistants and agent tooling, from persistent memory and response-quality scoring to MCP tool integrations
 
-- Pursuing a Google UX Design Professional Certificate
+### Level Ups 🆙
+
+- **2025 – Present:** Software Product Engineer Sr. (previously Senior Software Developer), Walt Disney Imagineering
+- **2024 – 2025:** Software Developer, Walt Disney Imagineering
+- **2022 – 2024:** Associate Software Developer, Walt Disney Imagineering
+- **Summer 2021:** Software Engineering Intern, Salesforce
 
 ## Courses 🎓
 
@@ -37,5 +43,10 @@ Real-Time 3D Computer Graphics Software, Advanced Computer Graphics, Introductio
 
 ## What I am Currently Reading 📖 
 
-- [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) by Brené Brown
-- [Introduction to Show Networking](https://www.amazon.com/Introduction-Show-Networking-John-Huntington/dp/1735763802) by John Huntington
+<div class="book">
+  <a class="book-cover" href="https://www.penguinrandomhouse.com/series/43C/dungeon-crawler-carl"><img src="https://covers.openlibrary.org/b/id/15142854-M.jpg" alt="Cover of Dungeon Crawler Carl by Matt Dinniman" width="110" loading="lazy"></a>
+  <div class="book-info">
+    <a href="https://www.penguinrandomhouse.com/series/43C/dungeon-crawler-carl">Dungeon Crawler Carl series</a>
+    <span>by Matt Dinniman</span>
+  </div>
+</div>

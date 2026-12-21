@@ -13,20 +13,14 @@ const users = [];
 
 const siteConfig = {
     title: 'Melina Lopez', // Title for your website.
-    tagline: 'Associate Software Developer at Walt Disney Imagineering with a curiosity and passion for storytelling through innovative technology.',
+    tagline: 'Senior Software Product Engineer at Walt Disney Imagineering, building AI assistants and agent tooling, with a curiosity and passion for storytelling through innovative technology.',
     profilePhoto: 'img/3B2A9843.jpg',
     url: 'https://Melinal23.github.io', // Your website URL
     baseUrl: '/tech-portfolio/', // Base URL for your project */
-    // For github.io type URLs, you would set the url and baseUrl like:
-    //   url: 'https://facebook.github.io',
-    //   baseUrl: '/test-site/',
 
     // Used for publishing and more
     projectName: 'tech-portfolio',
     organizationName: 'Melinal23',
-    // For top-level user or org sites, the organization is still the same.
-    // e.g., for the https://JoelMarcey.github.io site, it would be set like...
-    //   organizationName: 'JoelMarcey'
 
     // For no header links in the top nav bar -> headerLinks: [],
     headerLinks: [
@@ -41,10 +35,10 @@ const siteConfig = {
 
     favicon: 'img/favicon.ico',
 
-    /* Colors for website */
+    /* Colors for website (pastel pixel theme) */
     colors: {
-        primaryColor: '#2C312E',
-        secondaryColor: '#72C3E7',
+        primaryColor: '#FF8FB7',
+        secondaryColor: '#FFF7EC',
     },
 
     // This copyright info is used in /core/Footer.js and blog RSS/Atom feeds.
@@ -55,8 +49,13 @@ const siteConfig = {
         theme: 'default',
     },
 
+    // Fonts: pixel display face for headings, clean sans for reading.
+    stylesheets: [
+        'https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Silkscreen&family=Nunito:wght@400;600;800&display=swap',
+    ],
+
     // Add custom scripts here that would be placed in <script> tags.
-    scripts: ['https://buttons.github.io/buttons.js'],
+    scripts: ['https://buttons.github.io/buttons.js', '/tech-portfolio/js/game.js'],
 
     // On page navigation for the current documentation page.
     onPageNav: 'separate',
@@ -71,9 +70,38 @@ const siteConfig = {
         github: 'Melinal23',
     },
 
-    // You may provide arbitrary config keys to be used as needed by your
-    // template. For example, if you need your repo's URL...
-    // repoUrl: 'https://github.com/facebook/test-site',
+    // ---------- Homepage "character select" content ----------
+    // Edit these freely; the homepage reads from them.
+    player: {
+        className: 'Sr. Software Product Engineer',
+        guild: 'Walt Disney Imagineering',
+        origin: 'Cal Poly · BS CPE + MS CS',
+        // Stat bars: 0–100. Tune these to taste.
+        stats: [
+            { label: 'Full-Stack Eng', value: 90 },
+            { label: 'AI + Agents', value: 88 },
+            { label: 'Game Design', value: 80 },
+            { label: 'Computer Graphics', value: 75 },
+        ],
+    },
+
+    // Cards shown in the homepage "Quest Log". `anchor` links into docs/projects.
+    featuredProjects: [
+        { title: 'The Paint Mage', img: 'img/quests/paintmage.jpg', anchor: 'the-paint-mage', tags: ['Unity 3D', 'C#', 'Team'], blurb: 'Top-down dungeon crawler where you draw your own tools with magical paint and climb the tower to reclaim your title.', featured: true },
+        { title: "Pot It Like It's Hot!", img: 'img/quests/potit.jpg', anchor: 'pot-it-like-its-hot', tags: ['Unity 2D', 'C#', 'Team'], blurb: 'Rescue un-mutated saplings and bring them home to the farm.' },
+        { title: 'Advanced Sponza Scene', img: 'img/quests/sponza.jpg', anchor: 'advanced-sponza-scene', tags: ['OpenGL', 'C++', 'Raytracing'], blurb: 'Deferred rendering, bloom, shadow maps and more.' },
+        { title: 'Pride Lands of Africa', img: 'img/quests/pridelands.jpg', anchor: 'a-journey-into-the-pride-lands-of-africa', tags: ['OpenGL', 'C++', 'Blender'], blurb: 'Real-time recreation of an iconic opening scene, with skybox, height and normal mapping, billboards and hierarchical animation.', featured: true },
+        { title: 'Pawsome Adventure', img: 'img/quests/pawsome.jpg', anchor: 'pawsome-adventure', tags: ['Unity 3D', 'C#'], blurb: 'Collect every bone in the house before time runs out.' },
+        { title: 'Trembly, The Selfless Turtle', img: 'img/quests/trembly.jpg', anchor: 'trembly-the-selfless-turtle', tags: ['Greenfoot', 'Java'], blurb: 'A timid turtle faces his fears to help a mama bird.', pixel: true },
+        { title: 'The Psyche Journey', img: 'img/quests/psyche.jpg', anchor: 'the-psyche-journey', tags: ['Inform7', 'Interactive Fiction'], blurb: 'Recover three lost memories to find your way home.' },
+    ],
+
+    achievements: [
+        { icon: '★', title: 'Outstanding Woman in Engineering', sub: 'Award Nominee · Spring 2021' },
+        { icon: '✦', title: "Dean's List", sub: 'Spring 2021' },
+        { icon: '◆', title: 'Adele Alessio Scholarship', sub: 'Computer Programming & Engineering · Fall 2020' },
+        { icon: '▲', title: "President's Honors List", sub: 'Spring 2019' },
+    ],
 };
 
 module.exports = siteConfig;

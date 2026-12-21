@@ -6,7 +6,7 @@ title: Projects
 ## The Psyche Journey 
 
 
-<img src="./assets/Cover.png" align="left" width="200" height="200">
+<img src="/tech-portfolio/docs/assets/Cover.png" align="left" width="200" height="200">
 
 **Description**
 
@@ -14,17 +14,17 @@ Interactive fiction game developed using Inform7.
 
 You are at one of your soccer games, which has 5 minutes left on the clock, thus inducing high stress and nervousness from you. You are on the field waiting for the ball to be passed to you when all of a sudden you find yourself in a world unknown to you. When you wake up in this world you lack memory of what happened, who you are, and other memories. It is your mission to recover three lost memories to fully remember what occurred and get back to your life.
 
-<a href="./assets/The Psyche Journey.zblorb" download>Download Game</a> (.zblorb)
+<a href="/tech-portfolio/docs/assets/The Psyche Journey.zblorb" download>Download Game</a> (.zblorb)
 
-<a href="./assets/playthrough.txt" download>Download Playthrough</a>
+<a href="/tech-portfolio/docs/assets/playthrough.txt" download>Download Playthrough</a>
 
-<a href="./assets/playthrough2.txt" download>Download Playthrough I</a>
+<a href="/tech-portfolio/docs/assets/playthrough2.txt" download>Download Playthrough I</a>
 
 
 ## Pot It Like It's Hot! 
 
 <video controls="true" allowfullscreen="true" width="500">
-  <source src="./assets/PotItDemo.mp4" type="video/mp4" width="500">
+  <source src="/tech-portfolio/docs/assets/PotItDemo.mp4" type="video/mp4" width="500">
 </video>
 
 **Description**
@@ -43,7 +43,7 @@ My contributions: Title Screen, Home Scene, Level 2, pause menu, Patrolling Plan
 
 ## Trembly, The Selfless Turtle 
 
-![](./assets/trembly1.png)  ![](./assets/trembly3.png)  ![](./assets/trembly2.png)
+![](/tech-portfolio/docs/assets/trembly1.png)  ![](/tech-portfolio/docs/assets/trembly3.png)  ![](/tech-portfolio/docs/assets/trembly2.png)
 
 **Description**
 
@@ -60,7 +60,7 @@ Responsibilities: Finding the visuals for the game, including backgrounds, music
 ## The Paint Mage 
 
 <video controls="true" allowfullscreen="true" width="500">
-  <source src="./assets/pagemageplay.mp4" type="video/mp4" width="500">
+  <source src="/tech-portfolio/docs/assets/pagemageplay.mp4" type="video/mp4" width="500">
 </video>
 
 **Description**
@@ -73,7 +73,7 @@ In this top-down dungeon crawler game, you control a Paint Mage who finds themse
 
 ## Pawsome Adventure
 
-![](./assets/pawsomesc.png)
+![](/tech-portfolio/docs/assets/pawsomesc.png)
 
 **Description**
 
@@ -93,9 +93,9 @@ mouse - look around
 
 ## A Journey into the Pride Lands of Africa
 
-![](./assets/sc1.PNG) 
+![](/tech-portfolio/docs/assets/sc1.PNG) 
 
-![](./assets/sc2.PNG)
+![](/tech-portfolio/docs/assets/sc2.PNG)
 
 **Description**
 
@@ -119,17 +119,17 @@ s - move backwards
 
 d - look right
 
-<a href="./assets/lab terrain.sln" download>Download</a> (.sln)
+<a href="/tech-portfolio/docs/assets/lab terrain.sln" download>Download</a> (.sln)
 
 [Download](https://drive.google.com/file/d/1Mds4g30hMjVAFWAGV635GqDiPlEo0h_b/view?usp=sharing) (.zip)
 
 ## Advanced Sponza Scene
 
-![](./assets/sponza_1.PNG) 
+![](/tech-portfolio/docs/assets/sponza_1.PNG) 
 
-![](./assets/sponza_2.PNG)
+![](/tech-portfolio/docs/assets/sponza_2.PNG)
 
-![](./assets/sponza_3.PNG)
+![](/tech-portfolio/docs/assets/sponza_3.PNG)
 
 **Description**
 
